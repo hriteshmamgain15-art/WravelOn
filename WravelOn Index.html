@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>WravelOn | Journey Beyond Limits</title>
+<meta name="claude:search" content="WravelOn link-in-bio page for Instagram: a Linktree-style mobile page listing trips from Delhi/NCR (Manali-Kasol, Jibhi-Tirthan, McLeodganj-Triund, Chopta-Tungnath, Jaisalmer-Longewala, Udaipur-Mount Abu). Each trip opens an AI-style day-by-day itinerary that types itself out, with a short lead form that sends a prefilled WhatsApp message. Includes a 3-question trip finder.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#fbf4e8;--ink:#23183a;--mut:#6b6080;--pan:#fff;--ln:#eadfc9;--acc:#d9531e;--accink:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--serif:Fraunces,Georgia,serif;--sans:"DM Sans","Trebuchet MS",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e0b1c;--ink:#f7eddc;--mut:#b4abd0;--pan:#1a1633;--ln:#2e2956;--acc:#ff8a4c;--accink:#2a1206;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e0b1c;--ink:#f7eddc;--mut:#b4abd0;--pan:#1a1633;--ln:#2e2956;--acc:#ff8a4c;--accink:#2a1206;color-scheme:dark}
+html{background:var(--bg);scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:radial-gradient(120% 50% at 50% 0,#ff9b5755,transparent 70%),var(--bg);color:var(--ink);font:400 16px/1.5 var(--sans);min-height:100vh}
+.col{max-width:480px;margin:0 auto;padding:26px 16px 40px}
+button{font:inherit;color:inherit;cursor:pointer}
+.pf{text-align:center}
+.av{width:86px;height:86px;border-radius:50%;margin:0 auto 10px;display:grid;place-items:center;background:linear-gradient(#7b2d6b,#ff9b57);color:#fff;font:600 38px var(--serif);box-shadow:0 0 0 4px var(--bg),0 0 0 6px var(--acc)}
+h1{font:600 26px/1.15 var(--serif);margin:0}.pf p{margin:6px 0 0;color:var(--mut);font-size:15px}
+.tags{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:12px 0 18px}
+.tags span{font-size:12.5px;padding:4px 11px;border-radius:99px;border:1px solid var(--ln);background:var(--pan)}
+.ai{display:flex;align-items:center;gap:12px;width:100%;box-sizing:border-box;border:0;border-radius:18px;padding:15px 16px;margin-bottom:14px;text-align:left;color:#fff;background:linear-gradient(120deg,#7b2d6b,#e0597a 55%,#ff9b57);box-shadow:0 10px 26px rgba(224,89,122,.35);position:relative;overflow:hidden}
+.ai::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-100%);animation:sh 3.2s infinite}
+@keyframes sh{to{transform:translateX(100%)}}
+.ai b{display:block;font:600 18px var(--serif)}.ai small{opacity:.92}
+.sp{font-size:26px}
+.lk{display:flex;align-items:center;gap:12px;width:100%;box-sizing:border-box;background:var(--pan);border:1px solid var(--ln);border-radius:18px;padding:8px;margin-bottom:10px;text-align:left;transition:transform .2s,box-shadow .2s}
+.lk:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(40,20,80,.18)}
+.lk svg{width:68px;height:68px;border-radius:12px;flex:none}
+.lk div{flex:1;min-width:0}.lk b{display:block;font:600 17px/1.2 var(--serif)}.lk small{color:var(--mut);font-size:13px}
+.lk em{font-style:normal;font-weight:700;color:var(--acc);font-size:13px;white-space:nowrap;padding-right:6px}
+.sec{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin:20px 4px 10px;font-weight:700}
+.lk.s{padding:13px 16px;font-weight:500}.lk.s em{font-size:18px}
+.deal{margin:0 0 18px;font-weight:700;font-size:14px;padding:10px 14px;border-radius:14px;background:color-mix(in srgb,var(--acc) 18%,transparent);border:1px solid var(--acc)}
+a.lk{color:inherit;text-decoration:none}
+.note{font-size:13.5px;background:var(--pan);border:1px solid var(--ln);border-left:3px solid var(--acc);border-radius:10px;padding:9px 12px;margin:10px 0;color:var(--mut)}
+.ft{display:block;text-align:center;color:var(--mut);font-size:12.5px;margin-top:22px}
+/* sheet */
+#sh{position:fixed;inset:0;z-index:50;background:rgba(10,6,24,.6);display:flex;align-items:flex-end;justify-content:center;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+#sh[hidden]{display:none}
+.sheet{background:var(--bg);width:100%;max-width:520px;max-height:92vh;overflow:auto;border-radius:24px 24px 0 0;animation:up .35s ease-out;position:relative}
+@keyframes up{from{transform:translateY(60px);opacity:0}}
+.sheet>svg.sc{width:100%;height:150px;display:block}
+.x{position:absolute;right:12px;top:12px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(20,10,40,.6);color:#fff;font-size:22px;line-height:1;z-index:2}
+.bd{padding:16px 18px 8px}
+.spark{display:inline-flex;gap:6px;align-items:center;font-size:12.5px;font-weight:700;color:var(--acc);letter-spacing:.06em;text-transform:uppercase}
+.bd h2{font:600 26px/1.15 var(--serif);margin:4px 0 4px}.bd .m{color:var(--mut);font-size:14px}
+.sk{height:12px;border-radius:6px;margin:14px 0;background:linear-gradient(90deg,var(--ln) 25%,var(--pan) 50%,var(--ln) 75%);background-size:200% 100%;animation:sk 1.1s linear infinite}
+@keyframes sk{to{background-position:-200% 0}}
+.dy{border-left:3px solid var(--acc);padding:2px 0 2px 14px;margin:16px 0}
+.dy h3{font:600 16px var(--sans);margin:0 0 2px;color:var(--acc)}.dy p{margin:0;font-size:15px}
+.cur::after{content:"▍";color:var(--acc);animation:bl .7s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.inc{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.inc span{font-size:13px;background:var(--pan);border:1px solid var(--ln);border-radius:99px;padding:4px 11px}
+.fm{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.fm input{font:inherit;color:var(--ink);background:var(--pan);border:1px solid var(--ln);border-radius:12px;padding:12px;width:100%;box-sizing:border-box}
+.fm input:first-child{grid-column:1/-1}
+.cta{position:sticky;bottom:0;padding:10px 18px calc(14px + env(safe-area-inset-bottom,0px));background:linear-gradient(transparent,var(--bg) 30%)}
+.btn{display:block;width:100%;text-align:center;border:0;border-radius:99px;padding:15px;font:700 16px var(--sans);background:#25a55f;color:#fff;box-shadow:0 8px 20px rgba(37,165,95,.35);text-decoration:none;box-sizing:border-box}
+.btn.alt{background:var(--pan);color:var(--ink);border:1px solid var(--ln);box-shadow:none;margin-top:8px}
+.ch{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.ch button{border:1px solid var(--ln);background:var(--pan);border-radius:99px;padding:10px 16px;font-size:15px}
+.ch button:hover{border-color:var(--acc);background:var(--acc);color:var(--accink)}
+.bub{background:var(--pan);border:1px solid var(--ln);border-radius:18px 18px 18px 4px;padding:12px 14px;margin:10px 0;max-width:92%}
+.me{margin-left:auto;background:var(--acc);color:var(--accink);border-radius:18px 18px 4px 18px;border:0;width:fit-content}
+.hint{font-size:12.5px;color:var(--mut);text-align:center;margin:4px 0 8px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head>
+<body><div class="col">
+ <div class="pf"><div class="av">W</div><h1>WravelOn</h1><p>Journey Beyond Limits</p>
+  <div class="tags"><span>Overnight departures</span><span>Trip captain on every trip</span><span>Honest pricing</span></div>
+  <div class="deal">🎄 Christmas &amp; New Year plans · Every weekend from Delhi · Starting from ₹6,500</div></div>
+ <button class="ai" id="fd"><span class="sp">✨</span><span><b>Find my perfect trip</b><small>3 quick taps. No forms.</small></span></button>
+ <div class="sec">Pick your trip · tap for the itinerary</div><div id="ls"></div>
+ <div class="sec">More</div>
+ <button class="lk s" id="cu"><div>Plan a custom trip for my group</div><em>→</em></button>
+ <a class="lk s" href="https://wravelon.com" target="_blank" rel="noopener"><div>See all trips on our website</div><em>↗</em></a>
+ <a class="lk s" href="tel:+919625852399"><div>Call us: 9625852399</div><em>☎</em></a>
+ <div class="ft">wravelon.com · Instagram @Wravel.on</div>
+</div>
+<div id="sh" hidden><div class="sheet" id="sb"></div></div>
+<script>
+const $=s=>document.querySelector(s),sl=ms=>new Promise(r=>setTimeout(r,ms));
+const WA='919625852399',SRC=(new URLSearchParams(location.search).get('src')||'instagram').slice(0,24);
+const wl=m=>`https://wa.me/${WA}?text=`+encodeURIComponent(m);
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const T=[
+{id:'MK',n:'Manali–Kasol Christmas & New Year',k:'m',d:'3D/2N',v:['Celebrate','Mountains'],a:'#1f2a6b',b:'#e0795a',su:'#ffd48a',m1:'#33407f',m2:'#141a45',
+ days:[['Evening before · Leave Delhi','Board the overnight ride from Delhi, meet your trip captain and group, and settle in.'],['Day 1 · Arrive Manali','Fresh mountain morning, check-in and rest. Afternoon at Mall Road and Old Manali, with the Hadimba temple nearby.'],['Day 2 · Manali and the celebration night','A day of Manali sightseeing, snow points depending on the weather. Evening: bonfire, music and cake cutting on celebration batches.'],['Day 3 · Kasol by the river','Drive to Kasol, walk the Parvati river banks and café-hop before the overnight journey back to Delhi.']],
+ inc:['Christmas & New Year batches','Bonfire + music','Overnight from Delhi','Trip captain']},
+{id:'JT',n:'Jibhi & Tirthan Valley',k:'m',d:'3D/2N',v:['Valleys','Chill'],a:'#12372a',b:'#9fd3a0',su:'#fff0c0',m1:'#2d6a4f',m2:'#0f2f23',
+ days:[['Evening before · Leave Delhi','Overnight ride from Delhi with your trip captain and group.'],['Day 1 · Arrive in Jibhi','Settle into the valley, walk to the Jibhi waterfall and the forest paths, then a slow café evening.'],['Day 2 · Jalori Pass and Serolsar Lake','Drive up to Jalori Pass and walk through the forest to Serolsar Lake, weather permitting. Relaxed evening at the stay.'],['Day 3 · Tirthan Valley and home','Riverside morning in Tirthan, then begin the overnight journey back to Delhi.']],
+ inc:['Overnight from Delhi','Valley stay','Trip captain','Sightseeing as per plan']},
+{id:'MT',n:'McLeodganj & Triund Trek',k:'m',d:'3D/2N',v:['Trek','Mountains'],a:'#1b2b5b',b:'#f4a261',su:'#ffe5a8',m1:'#4a5ea0',m2:'#18214a',
+ days:[['Evening before · Leave Delhi','Overnight ride from Delhi with your trip captain and group.'],['Day 1 · McLeodganj','Arrive, check in, then explore the Dalai Lama temple area, Tibetan markets and cafés.'],['Day 2 · Triund trek','A day trek through oak and rhododendron forest to the Triund ridge, with sunset over the Dhauladhar range.'],['Day 3 · Bhagsu and return','Morning at Bhagsu Nag temple and waterfall, then the overnight journey back to Delhi.']],
+ inc:['Overnight from Delhi','Stay','Trip captain','Trek guidance'],note:'Wear proper trekking shoes for Triund and carry a warm layer for the ridge.'},
+{id:'CT',n:'Chopta, Tungnath & Deoriatal',k:'m',d:'3D/2N',v:['Trek','Spiritual'],a:'#24224f',b:'#ff9a76',su:'#ffe1b0',m1:'#4b4a8f',m2:'#1a1940',
+ days:[['Evening before · Leave Delhi','Meet the group and your captain at the pick-up point, get a short briefing, then start the overnight journey (about 450 km).'],['Day 1 · Devprayag, Dhari Devi and Ukhimath','Drive via Rishikesh to see the Devprayag sangam and seek blessings at Dhari Devi. Check in at a homestay or campsite with Chaukhambha and Kedarnath views, attend the evening aarti at Omkareshwar Temple, then dinner and a bonfire.'],['Day 2 · Tungnath trek','Early drive to the Chopta trek base, then trek to Tungnath, the highest Shiva temple in the world at about 12,073 ft. Fit trekkers can continue to Chandrashila at about 13,123 ft for 360° views. Return for dinner at the stay.'],['Day 3 · Deoriatal and return','After breakfast, drive to Sari Village and take the easy 2.3 km trek to Deoriatal lake, famous for its Chaukhamba reflections. Then begin the drive back to Delhi.']],
+ inc:['AC Tempo Traveller','2 nights homestay (sharing)','Breakfast x2, dinner x2','Bonfire (weather permitting)'],note:'High-ankle trekking shoes are a must. Chandrashila is an extra 1.5 km beyond the temple and optional. Forest entry fee is extra.'},
+{id:'JS',n:'Jaisalmer & Longewala',k:'d',d:'3D/2N',v:['Desert','Culture'],a:'#8c3b1a',b:'#ffcf7a',su:'#fff3c4',m1:'#d9863a',m2:'#a8531f',
+ days:[['Evening before · Leave Delhi','Start the overnight journey (about 800 km, 12 to 14 hours). Check your WravelOn hamper before you go.'],['Day 1 · Sam Sand Dunes','Reach the desert camp, then camel safari, jeep dune bashing and a Rajasthani folk night with a bonfire. Stay in Swiss tents.'],['Day 2 · Kuldhara, Tanot Mata and Longewala','Visit the abandoned village of Kuldhara, Tanot Mata Temple and the Longewala war memorial near the border. Back to camp for a second desert night.'],['Day 3 · Jaisalmer Fort and return','Explore Jaisalmer Fort, Gadisar Lake and Patwon Ki Haveli, then board the overnight journey back to Delhi.']],
+ inc:['AC vehicle all days','2 nights Swiss tents','Camel safari + jeep dune bashing','Folk show + bonfire'],note:'Desert nights get cold. Carry a warm layer. Entry fees to the fort museum and haveli are extra.'},
+{id:'UD',n:'Udaipur & Mount Abu',k:'t',d:'3D/2N',v:['Palaces','Culture'],a:'#3a2a6b',b:'#f6b26b',su:'#ffe2a0',m1:'#7a4fa0',m2:'#2a1a4d',
+ days:[['Evening before · Leave Gurugram','Board the AC Tempo Traveller between 8 and 10 PM. The overnight drive to Udaipur is about 670 km. Your trip captain is on board.'],['Day 1 · The City of Lakes','Arrive and check in, then explore the City Palace, Jagdish Temple, Gangaur Ghat and Bagore Ki Haveli.'],['Day 2 · Mount Abu day trip','Drive to Mount Abu (about 3 hours). Nakki Lake, the Dilwara Jain Temples and Mall Road, then back to Udaipur for dinner.'],['Day 3 · Lakes, hills and departure','Saheliyon Ki Bari, Bahubali Hills and Badi Lake, and an evening walk at Fateh Sagar. Then board the overnight journey back.']],
+ inc:['AC Tempo Traveller','2 nights hotel in Udaipur','Breakfast x2, dinner x2','Trip captain'],note:'Dilwara temples allow visitors 12 to 5 PM only, with no phones or cameras and modest dress. Entry fees and boat rides are extra.'}];
+function scene(p,c){const u='g'+p.id+c;let f=p.k=='d'?`<path d="M0 185 Q100 135 200 180 T400 165 V240 H0Z" fill="${p.m1}"/><path d="M0 220 Q120 170 240 212 T400 200 V240 H0Z" fill="${p.m2}"/>`:p.k=='m'?`<path d="M0 170 L70 100 L130 150 L200 70 L280 150 L340 105 L400 160 V240 H0Z" fill="${p.m1}"/><path d="M0 205 L90 145 L170 195 L260 130 L400 205 V240 H0Z" fill="${p.m2}"/>`:`<path d="M0 190 L80 150 L160 185 L250 140 L400 190 V240 H0Z" fill="${p.m1}"/><path d="M165 200 V140 Q200 30 235 140 V200Z M110 200 V165 Q130 105 150 165 V200Z M250 200 V165 Q270 105 290 165 V200Z" fill="${p.m2}"/><rect y="204" width="400" height="36" fill="${p.m2}"/>`;
+ return `<svg class="${c}" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="${u}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${p.a}"/><stop offset="1" stop-color="${p.b}"/></linearGradient></defs><rect width="400" height="240" fill="url(#${u})"/><circle cx="300" cy="82" r="32" fill="${p.su}" opacity=".92"/>${f}</svg>`}
+$('#ls').innerHTML=T.map(t=>`<button class="lk" data-id="${t.id}">${scene(t,'th')}<div><b>${t.n}</b><small>${t.d} · ${t.v.join(' · ')}</small></div><em>Plan →</em></button>`).join('');
+const sh=$('#sh'),sb=$('#sb');let ctl={stop:true};
+const shut=()=>{ctl.stop=true;sh.hidden=true};
+sh.onclick=e=>{if(e.target==sh||e.target.closest('.x'))shut()};
+addEventListener('keydown',e=>{if(e.key=='Escape')shut()});
+const head=h=>`<button class="x" aria-label="Close">×</button>${h}`;
+const msg=(t,f)=>`Hi WravelOn! ${f.name?`I’m ${f.name}. `:''}I saw your Instagram page and I’m interested in ${t}${f.pax?` for ${f.pax} people`:''}${f.date?` around ${f.date}`:''}. Please share the price and next dates.\n[Ref: ${f.ref||'GEN'} · Source: ${SRC}]`;
+function form(t){return (t?`<div class="inc">${t.inc.map(x=>`<span>${x}</span>`).join('')}</div>${t.note?`<div class="note">${t.note}</div>`:''}`:'')+`<div class="fm"><input id="fn" placeholder="Your name"><input id="fp" type="number" min="1" placeholder="Travellers"><input id="fdt" placeholder="Preferred dates"></div>
+<div class="hint">${t?'Sample plan. Starting from ₹6,500 per person. We confirm the final itinerary, dates and price on WhatsApp.':'We’ll reply on WhatsApp with options and dates.'}</div>`}
+function cta(name,ref){const b=$('#go');const g=i=>($(i)?$(i).value.trim():'');
+ b.onclick=()=>window.open(wl(msg(name,{name:g('#fn'),pax:g('#fp'),date:g('#fdt'),ref})),'_blank','noopener')}
+const ctaBar=l=>`<div class="cta"><a class="btn" id="go" role="button">${l}</a></div>`;
+async function typeIn(el,text,c){const w=text.split(' ');el.classList.add('cur');for(let i=0;i<w.length;i++){if(c.stop)return;el.textContent=w.slice(0,i+1).join(' ');if(!c.skip&&!RM)await sl(26)}el.classList.remove('cur')}
+async function openTrip(id){const t=T.find(x=>x.id==id);ctl.stop=true;const c=ctl={stop:false,skip:false};
+ sb.innerHTML=head(scene(t,'sc'))+`<div class="bd"><span class="spark">✨ AI trip plan</span><h2>${t.n}</h2><div class="m">${t.d} · ${t.v.join(' · ')} · Every weekend from Delhi</div><div id="it"><div class="sk" style="width:90%"></div><div class="sk" style="width:70%"></div><div class="sk" style="width:80%"></div></div><div id="fx" hidden>${form(t)}</div></div>`+ctaBar('Get this plan on WhatsApp');
+ sh.hidden=false;sb.scrollTop=0;cta(t.n,t.id);sb.onclick=e=>{if(!e.target.closest('input,#go,.x'))c.skip=true};
+ if(!RM)await sl(900);if(c.stop)return;$('#it').innerHTML='';
+ for(const [h,p] of t.days){if(c.stop)return;const d=document.createElement('div');d.className='dy';d.innerHTML=`<h3></h3><p></p>`;$('#it').appendChild(d);d.querySelector('h3').textContent=h;await typeIn(d.querySelector('p'),p,c)}
+ if(c.stop)return;$('#fx').hidden=false}
+/* finder */
+const Q1=['What’s your vibe?',['Bonfire & celebration','Trek with big views','Quiet valleys & cafés','Palaces & lakes','Desert & dunes']],Qt=['Which trek calls you?',['Temple & snow trail','Ridge & sunset camping']],Qw=['Who’s coming along?',['Friends','Family','Couple','Solo']];
+const nextQ=a=>{if(!a.length)return Q1;const tr=a[0].startsWith('Trek');if(tr&&a.length==1)return Qt;return a.length<(tr?3:2)?Qw:null};
+function pick(a){const v=a[0];
+ if(v.startsWith('Bonfire'))return['MK','Christmas and New Year nights with a bonfire, music and the mountains.'];
+ if(v.startsWith('Trek'))return a[1].startsWith('Temple')?['CT','Tungnath, the highest Shiva temple, plus Deoriatal lake and big Himalayan views.']:['MT','A forest climb to the Triund ridge for sunset over the Dhauladhar range.'];
+ if(v.startsWith('Quiet'))return['JT','Forest paths, waterfalls and a slow riverside valley.'];
+ if(v.startsWith('Palaces'))return['UD','Lakes and palaces in Udaipur, plus a cool day in Mount Abu.'];
+ return['JS','Camel safari, dune bashing and folk nights, plus the golden fort.']}
+function finder(){ctl.stop=true;const a=[];
+ sb.innerHTML=head('')+`<div class="bd" style="padding-top:46px"><span class="spark">✨ Trip finder</span><div id="cv"></div></div>`;sh.hidden=false;sb.onclick=null;
+ const ask=()=>{const q=nextQ(a);if(!q){done();return}const id='o'+a.length;
+  $('#cv').insertAdjacentHTML('beforeend',`<div class="bub">${q[0]}</div><div class="ch" id="${id}">${q[1].map(x=>`<button>${x}</button>`).join('')}</div>`);
+  $('#'+id).onclick=e=>{const b=e.target.closest('button');if(!b)return;$('#'+id).outerHTML=`<div class="bub me">${b.textContent}</div>`;a.push(b.textContent);setTimeout(ask,250)}};
+ const done=async()=>{const[id,why]=pick(a),t=T.find(x=>x.id==id);$('#cv').insertAdjacentHTML('beforeend',`<div class="bub" id="rs"></div>`);
+  await typeIn($('#rs'),`Best match: ${t.n} (${t.d}). ${why} Great for ${a[a.length-1].toLowerCase()}.`,{stop:false,skip:false});
+  $('#cv').insertAdjacentHTML('beforeend',`<div class="cta" style="position:static;padding:8px 0"><a class="btn" id="go" role="button">Send this to WhatsApp</a><button class="btn alt" id="sp">See the full itinerary</button></div>`);
+  $('#sp').onclick=()=>openTrip(id);$('#go').onclick=()=>window.open(wl(msg(t.n,{ref:id+'-FINDER'})+`\n(Looking for: ${a.join(', ')})`),'_blank','noopener')};
+ ask()}
+function custom(){ctl.stop=true;
+ sb.innerHTML=head('')+`<div class="bd" style="padding-top:46px"><span class="spark">✨ Custom trip</span><h2>Tell us your plan</h2><div class="m">Destination, dates, group size. We’ll build it with you.</div>${form(null)}</div>`+ctaBar('Continue on WhatsApp');
+ sh.hidden=false;sb.onclick=null;cta('a custom trip','CUSTOM')}
+document.addEventListener('click',e=>{const l=e.target.closest('.lk[data-id]');if(l)openTrip(l.dataset.id)});
+$('#fd').onclick=finder;$('#cu').onclick=custom;
+</script></body></html>
